@@ -1,4 +1,4 @@
-# Python tutorials — Saiful Bin Noor
+# Python tutorials: Saiful Bin Noor
 
 One Git repository containing five separate tutorial folders. Each program is independent; run it from the repository root using the commands below.
 
