@@ -1,0 +1,20 @@
+$ python3 Tutorial_5/main.py
+=== Customer Information ===
+Customer Name: izzad
+Food Ordered (Cake/Muffin): Cake
+Quantity: 2
+Price per Item (RM): 3
+Delivery (Y/N): Y
+
+========== RECEIPT ==========
+Customer : izzad
+Food     : Cake
+Quantity : 2
+Price    : RM 3.00
+-----------------------------
+Subtotal       : RM 6.00
+Service (5%)   : RM 0.30
+Delivery Charge: RM 5.00
+-----------------------------
+Grand Total: RM 11.30
+=============================
