@@ -1,0 +1,30 @@
+Tutorial 4 (source title: Week 7 / Tutorial 7) — FoodExpress debugging
+
+Problem: calculate price times quantity without accepting invalid orders or crashing on bad input.
+
+Observed issues in the supplied template:
+1. main.py has an incomplete import and an unfinished total assignment.
+2. food_order.py has missing parameters, validation, calculation, and return value.
+3. float(input(...)) and int(input(...)) raise ValueError for non-numeric input.
+4. Formatting a validation message with :.2f would cause an error.
+5. The test example calls food_order(...) although the implementation template names the function calculate_total(...). The function and tests must use one consistent name.
+
+Corrections:
+- Import calculate_total from food_order and call it with price and quantity.
+- Require a finite positive price and a positive whole-number quantity.
+- Return the messages "invalid price" and "invalid quantity" for invalid arguments.
+- Catch conversion errors in main.py and display a clear message.
+- Apply currency formatting only to a numeric result.
+
+Chosen assumptions: free/zero-price orders and zero-quantity orders are invalid. The sheet does not explicitly define these boundaries. Price is validated before quantity in the calculation function.
+
+Testing:
+Run python3 -m pytest Tutorial_4 -v from the repository root after installing requirements-dev.txt.
+The tests cover totals 20, 30, 100, 10, a decimal price, invalid prices, and invalid quantities.
+The sample screenshot shows four tests, but the listed activity asks for more cases; this solution tests all listed categories.
+
+Manual checks:
+Price 10, quantity 2 => Total Payment = RM 20.00.
+Price -1, quantity 2 => invalid price.
+Price 10, quantity 0 => invalid quantity.
+Text instead of a number should display the relevant error without a traceback.
